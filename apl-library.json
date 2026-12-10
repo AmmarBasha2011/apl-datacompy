@@ -3,7 +3,7 @@
  "package": "datacompy",
  "version": "1.0.0",
  "title": "مكتبة datacompy للغة APL",
- "description": "مكتبة datacompy للغة APL. كلمات عربية للغة APL تلف حزمة datacompy.",
+ "description": "مقارنة DataFrames بأسماء عربية: بناء التقرير والأعمدة الفريدة.",
  "entry": "datacompy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
